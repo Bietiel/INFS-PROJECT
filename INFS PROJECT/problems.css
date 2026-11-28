@@ -29,6 +29,10 @@ body {
     color: white;
 }
 
+h1, h2 {
+    color: white;
+}
+
 .container-fluid {
     padding: 25px;
     margin-bottom: 30px;
@@ -36,8 +40,9 @@ body {
 
 .section {
     display: flex;
-    align-items: stretch;
-    gap: 25px;
+    flex-direction: row;
+    align-items: center;
+    gap: 15px;
     margin-bottom: 40px;
 }
 
@@ -69,4 +74,35 @@ body {
     color: white;
     font-size: 20px;
     text-decoration: underline;
+}
+
+
+@media (max-width: 768px) {
+
+    .section {
+        flex-direction: row;
+        gap: 10px;
+    }
+
+    .textbox {
+        width: 65%;
+        padding: 10px;
+    }
+
+    .picture {
+        width: 35%;
+        height: auto;
+    }
+
+    .textbox p {
+        font-size: 12px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
 }
